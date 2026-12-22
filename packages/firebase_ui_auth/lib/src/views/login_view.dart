@@ -7,9 +7,9 @@ import 'package:firebase_ui_auth/firebase_ui_auth.dart';
 import 'package:firebase_ui_localizations/firebase_ui_localizations.dart';
 import 'package:firebase_ui_oauth/firebase_ui_oauth.dart'
     hide OAuthProviderButtonBase;
-import 'package:flutter/cupertino.dart' hide Title;
+import 'package:cupertino_ui/cupertino_ui.dart' hide Title;
 import 'package:flutter/gestures.dart';
-import 'package:flutter/material.dart' hide Title;
+import 'package:material_ui/material_ui.dart' hide Title;
 
 import '../widgets/internal/title.dart';
 

@@ -8,8 +8,8 @@ import 'package:firebase_ui_localizations/firebase_ui_localizations.dart';
 import 'package:firebase_ui_oauth/firebase_ui_oauth.dart'
     hide OAuthProviderButtonBase;
 import 'package:firebase_ui_shared/firebase_ui_shared.dart';
-import 'package:flutter/cupertino.dart' hide Title;
-import 'package:flutter/material.dart' hide Title;
+import 'package:cupertino_ui/cupertino_ui.dart' hide Title;
+import 'package:material_ui/material_ui.dart' hide LoadingIndicator, Title;
 import 'package:flutter/services.dart';
 
 import '../widgets/internal/rebuild_scope.dart';

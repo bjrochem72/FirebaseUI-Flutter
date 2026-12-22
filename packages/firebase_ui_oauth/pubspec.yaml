@@ -9,6 +9,8 @@ environment:
   sdk: ^3.9.0
 
 dependencies:
+  cupertino_ui: ^1.1.8
+  material_ui: ^1.13.0
   crypto: ^3.0.3
   firebase_auth: ^7.0.0
   firebase_ui_auth: ^4.0.0
