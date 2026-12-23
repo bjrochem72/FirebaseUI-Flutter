@@ -30,6 +30,28 @@ import 'theme.dart';
 ///
 ///   runApp(MyApp());
 /// }
+/// Apple's "the user closed the sheet" (`ASAuthorizationError.canceled`,
+/// 1001) in every shape the text of an error can carry it: the older
+/// `Code: 1001`, `...AuthorizationError Code=1001`, and the plain text of an
+/// NSError, `...AuthorizationError error 1001.`. The iPhone's time-out is
+/// -1001 and does not match.
+final _appleCancelPattern = RegExp(
+  r'Code:\s*1001\b|AuthorizationError\s+(?:Code=|error\s+)1001\b',
+);
+
+/// Whether [error] means that the user closed the Apple sign-in sheet. Firebase
+/// reports it as code `canceled`, as `web-context-canceled` (the web flow on
+/// Android), or as another code such as `unknown` with Apple's 1001 only in
+/// its text.
+@visibleForTesting
+bool isAppleSignInCancel(Object error) {
+  if (error is! fba.FirebaseAuthException) return false;
+  if (error.code == 'canceled' || error.code == 'web-context-canceled') {
+    return true;
+  }
+  return _appleCancelPattern.hasMatch(error.message ?? '');
+}
+
 class AppleProvider extends OAuthProvider {
   @override
   final providerId = 'apple.com';
@@ -80,14 +102,26 @@ class AppleProvider extends OAuthProvider {
       currentUser
           .linkWithProvider(firebaseAuthProvider)
           .then(_onLinked)
-          .catchError(authListener.onError);
+          .catchError(handleSignInError);
       return;
     }
 
     auth
         .signInWithProvider(firebaseAuthProvider)
         .then(authListener.onSignedIn)
-        .catchError(authListener.onError);
+        .catchError(handleSignInError);
+  }
+
+  /// Sends a closed Apple sheet to [AuthListener.onCanceled], as the Google
+  /// provider and the platform sign-in already do, so no error text shows
+  /// under the button. Every other error still goes to [AuthListener.onError].
+  @visibleForTesting
+  void handleSignInError(Object error) {
+    if (isAppleSignInCancel(error)) {
+      authListener.onCanceled();
+    } else {
+      authListener.onError(error);
+    }
   }
 
   @override
