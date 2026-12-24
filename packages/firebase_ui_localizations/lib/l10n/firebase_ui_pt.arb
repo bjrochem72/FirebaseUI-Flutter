@@ -26,17 +26,17 @@
     "description": "Used as a label of the country code picker dropdown.",
     "placeholders": {}
   },
-  "confirmPasswordDoesNotMatchErrorText": "As senhas não correspondem",
+  "confirmPasswordDoesNotMatchErrorText": "As palavras-passe não correspondem",
   "@confirmPasswordDoesNotMatchErrorText": {
     "description": "Used as an error text when provided passwords do not match.",
     "placeholders": {}
   },
-  "confirmPasswordInputLabel": "Confirmar senha",
+  "confirmPasswordInputLabel": "Confirmar palavra-passe",
   "@confirmPasswordInputLabel": {
     "description": "Used as a label of the PasswordInput that confirms a provided password.",
     "placeholders": {}
   },
-  "confirmPasswordIsRequiredErrorText": "Confirme sua senha",
+  "confirmPasswordIsRequiredErrorText": "Confirme a sua palavra-passe",
   "@confirmPasswordIsRequiredErrorText": {
     "description": "Used as an error text when PasswordInput used to confirm the password is empty.",
     "placeholders": {}
@@ -51,17 +51,17 @@
     "description": "Used as a placeholder of the country code input.",
     "placeholders": {}
   },
-  "credentialAlreadyInUseErrorText": "Este provedor está associado a uma conta de usuário diferente.",
+  "credentialAlreadyInUseErrorText": "Este fornecedor está associado a uma conta de utilizador diferente.",
   "@credentialAlreadyInUseErrorText": {
     "description": "Error text that is show when user tries to use an OAuth provider that doesn't belong to currently signed in user account.",
     "placeholders": {}
   },
-  "deleteAccount": "Excluir conta",
+  "deleteAccount": "Eliminar conta",
   "@deleteAccount": {
     "description": "Used as a label of the DeleteAccountButton.",
     "placeholders": {}
   },
-  "differentMethodsSignInTitleText": "Use um dos métodos a seguir para fazer login",
+  "differentMethodsSignInTitleText": "Use um dos seguintes métodos para iniciar sessão",
   "@differentMethodsSignInTitleText": {
     "description": "Used as a title of the dialog that indicates that there are different available sign in methods for a provided email.",
     "placeholders": {}
@@ -76,22 +76,22 @@
     "description": "",
     "placeholders": {}
   },
-  "emailInputLabel": "Email",
+  "emailInputLabel": "E-mail",
   "@emailInputLabel": {
     "description": "Used as a label of the EmailInput.",
     "placeholders": {}
   },
-  "emailIsRequiredErrorText": "O email é obrigatório",
+  "emailIsRequiredErrorText": "O e-mail é obrigatório",
   "@emailIsRequiredErrorText": {
     "description": "Used as an error text of the EmailInput when the email is empty.",
     "placeholders": {}
   },
-  "emailLinkSignInButtonLabel": "Fazer login com um link mágico",
+  "emailLinkSignInButtonLabel": "Iniciar sessão com ligação mágica",
   "@emailLinkSignInButtonLabel": {
     "description": "Used as a label of the EmailLinkSignInButton.",
     "placeholders": {}
   },
-  "emailTakenErrorText": "Já existe uma conta com este email",
+  "emailTakenErrorText": "Já existe uma conta com este e-mail",
   "@emailTakenErrorText": {
     "description": "Used as an error message when the user tries to sign up with an email that is already used.",
     "placeholders": {}
@@ -101,7 +101,7 @@
     "description": "Button label that suggests to enable 2FA",
     "placeholders": {}
   },
-  "enableMoreSignInMethods": "Ative mais métodos de login",
+  "enableMoreSignInMethods": "Ativar mais métodos de início de sessão",
   "@enableMoreSignInMethods": {
     "description": "Used as a hint to connect more providers.",
     "placeholders": {}
@@ -111,22 +111,22 @@
     "description": "Used as a label of the SMSCodeInput.",
     "placeholders": {}
   },
-  "findProviderForEmailTitleText": "Insira seu email para continuar",
+  "findProviderForEmailTitleText": "Introduza o seu e-mail para continuar",
   "@findProviderForEmailTitleText": {
     "description": "Used as a title of the FindProvidersForEmailView.",
     "placeholders": {}
   },
-  "forgotPasswordButtonLabel": "Esqueceu a senha?",
+  "forgotPasswordButtonLabel": "Esqueceu-se da palavra-passe?",
   "@forgotPasswordButtonLabel": {
     "description": "Used as a label of the ForgotPasswordButton.",
     "placeholders": {}
   },
-  "forgotPasswordHintText": "Forneça seu email. Depois disso, vamos enviar uma mensagem com um link para redefinir sua senha",
+  "forgotPasswordHintText": "Indique o seu e-mail e enviamos-lhe uma ligação para repor a sua palavra-passe",
   "@forgotPasswordHintText": {
     "description": "Used as a hint on a ForgotPasswordView.",
     "placeholders": {}
   },
-  "forgotPasswordViewTitle": "Esqueci a senha",
+  "forgotPasswordViewTitle": "Palavra-passe esquecida",
   "@forgotPasswordViewTitle": {
     "description": "Used as a title of the ForgotPasswordView.",
     "placeholders": {}
@@ -150,7 +150,7 @@
     "description": "Used as an error text when provide country code is invalid.",
     "placeholders": {}
   },
-  "isNotAValidEmailErrorText": "Forneça um email válido",
+  "isNotAValidEmailErrorText": "Indique um e-mail válido",
   "@isNotAValidEmailErrorText": {
     "description": "Used as an error text of the EmailInput if the provided email is not valid.",
     "placeholders": {}
@@ -160,7 +160,7 @@
     "description": "",
     "placeholders": {}
   },
-  "linkEmailButtonText": "Próximo",
+  "linkEmailButtonText": "Seguinte",
   "@linkEmailButtonText": {
     "description": "Used as a label of the EmailForm submit button when the AuthAction is AuthAction.link.",
     "placeholders": {}
@@ -175,7 +175,7 @@
     "description": "",
     "placeholders": {}
   },
-  "mfaTitle": "Verificação em duas etapas",
+  "mfaTitle": "Verificação em dois passos",
   "@mfaTitle": {
     "description": "2-step verification settings tile title.",
     "placeholders": {}
@@ -210,17 +210,17 @@
     "description": "Label that suggests that 2-step verification is enabled",
     "placeholders": {}
   },
-  "passwordInputLabel": "Senha",
+  "passwordInputLabel": "Palavra-passe",
   "@passwordInputLabel": {
     "description": "Used as a label of the PasswordInput.",
     "placeholders": {}
   },
-  "passwordIsRequiredErrorText": "A senha é obrigatória",
+  "passwordIsRequiredErrorText": "A palavra-passe é obrigatória",
   "@passwordIsRequiredErrorText": {
     "description": "Used as an error text when PasswordInput is empty.",
     "placeholders": {}
   },
-  "passwordResetEmailSentText": "Enviámos para seu email um link que permite redefinir sua senha. Confira sua caixa de entrada.",
+  "passwordResetEmailSentText": "Enviámos-lhe um e-mail com uma ligação para repor a sua palavra-passe. Verifique o seu e-mail.",
   "@passwordResetEmailSentText": {
     "description": "Indicates that the password reset email was sent.",
     "placeholders": {}
@@ -240,7 +240,7 @@
     "description": "Used as an error text when PhoneInput is empty.",
     "placeholders": {}
   },
-  "phoneVerificationViewTitleText": "Insira seu número de telefone",
+  "phoneVerificationViewTitleText": "Introduza o seu número de telefone",
   "@phoneVerificationViewTitleText": {
     "description": "Used as a title of the PhoneInputView.",
     "placeholders": {}
@@ -250,7 +250,7 @@
     "description": "A title of the ProfileScreen.",
     "placeholders": {}
   },
-  "provideEmail": "Forneça seu email e senha",
+  "provideEmail": "Indique o seu e-mail e a sua palavra-passe",
   "@provideEmail": {
     "description": "Used as a title of the EmailSignUpDialog.",
     "placeholders": {}
@@ -260,7 +260,7 @@
     "description": "",
     "placeholders": {}
   },
-  "registerActionText": "Inscrever-se",
+  "registerActionText": "Registar-se",
   "@registerActionText": {
     "description": "Used as a label of the EmailForm submit button when the AuthAction is AuthAction.signUp.",
     "placeholders": {}
@@ -270,12 +270,12 @@
     "description": "Used as a hint text of the LoginView suggesting to create a new account.",
     "placeholders": {}
   },
-  "registerText": "Inscrever-se",
+  "registerText": "Registar-se",
   "@registerText": {
     "description": "Used as a title of the LoginView when AuthAction is AuthAction.signUp.",
     "placeholders": {}
   },
-  "resetPasswordButtonLabel": "Redefinir senha",
+  "resetPasswordButtonLabel": "Repor palavra-passe",
   "@resetPasswordButtonLabel": {
     "description": "Used as a label of submit button of the ForgotPasswordView.",
     "placeholders": {}
@@ -284,12 +284,12 @@
     "description": "A representation of the runtime type of the object.",
     "placeholders": {}
   },
-  "sendLinkButtonLabel": "Enviar link mágico",
+  "sendLinkButtonLabel": "Enviar ligação mágica",
   "@sendLinkButtonLabel": {
     "description": "Used as a label of the submit button on the EmailLinkSignInView.",
     "placeholders": {}
   },
-  "signInActionText": "Fazer login",
+  "signInActionText": "Iniciar sessão",
   "@signInActionText": {
     "description": "Used as a label of the EmailForm submit button when the AuthAction is AuthAction.signIn.",
     "placeholders": {}
@@ -299,57 +299,57 @@
     "description": "Used as a hint text of the LoginView suggesting to sign in instead of registering a new account.",
     "placeholders": {}
   },
-  "signInMethods": "Métodos de login",
+  "signInMethods": "Métodos de início de sessão",
   "@signInMethods": {
     "description": "Used as a label of the row showing connected providers.",
     "placeholders": {}
   },
-  "signInText": "Fazer login",
+  "signInText": "Iniciar sessão",
   "@signInText": {
     "description": "Used as a title of the LoginView when AuthAction is AuthAction.signIn.",
     "placeholders": {}
   },
-  "signInWithAppleButtonText": "Fazer login com a Apple",
+  "signInWithAppleButtonText": "Iniciar sessão com a Apple",
   "@signInWithAppleButtonText": {
     "description": "Used as a label of the OAuthProviderButton for Apple provider.",
     "placeholders": {}
   },
-  "signInWithEmailLinkSentText": "Enviámos um link mágico para seu email. Confira sua caixa de entrada e clique nesse link para fazer login",
+  "signInWithEmailLinkSentText": "Enviámos-lhe um e-mail com uma ligação mágica. Verifique o seu e-mail e siga a ligação para iniciar sessão",
   "@signInWithEmailLinkSentText": {
     "description": "Indicates that email with a sign in link was sent.",
     "placeholders": {}
   },
-  "signInWithEmailLinkViewTitleText": "Fazer login com um link mágico",
+  "signInWithEmailLinkViewTitleText": "Iniciar sessão com ligação mágica",
   "@signInWithEmailLinkViewTitleText": {
     "description": "Used as a title on the EmailLinkSignInView.",
     "placeholders": {}
   },
-  "signInWithFacebookButtonText": "Fazer login com o Facebook",
+  "signInWithFacebookButtonText": "Iniciar sessão com o Facebook",
   "@signInWithFacebookButtonText": {
     "description": "Used as a label of the OAuthProviderButton for Facebook provider.",
     "placeholders": {}
   },
-  "signInWithGoogleButtonText": "Fazer login com o Google",
+  "signInWithGoogleButtonText": "Iniciar sessão com o Google",
   "@signInWithGoogleButtonText": {
     "description": "Used as a label of the OAuthProviderButton for Google provider.",
     "placeholders": {}
   },
-  "signInWithPhoneButtonText": "Fazer login com seu smartphone",
+  "signInWithPhoneButtonText": "Iniciar sessão com o telemóvel",
   "@signInWithPhoneButtonText": {
     "description": "Used as a label of the PhoneVerificationButton.",
     "placeholders": {}
   },
-  "signInWithTwitterButtonText": "Fazer login com o Twitter",
+  "signInWithTwitterButtonText": "Iniciar sessão com o Twitter",
   "@signInWithTwitterButtonText": {
     "description": "Used as a label of the OAuthProviderButton for Twitter provider.",
     "placeholders": {}
   },
-  "signOutButtonText": "Sair",
+  "signOutButtonText": "Terminar sessão",
   "@signOutButtonText": {
     "description": "Used as a label of the SignOutButton.",
     "placeholders": {}
   },
-  "smsAutoresolutionFailedError": "Não foi possível preencher o código SMS automaticamente. Insira o código de forma manual",
+  "smsAutoresolutionFailedError": "Não foi possível obter o código SMS automaticamente. Introduza o código manualmente",
   "@smsAutoresolutionFailedError": {
     "description": "Used as an error text when AutoresolutionFailedException is being thrown.",
     "placeholders": {}
@@ -399,17 +399,17 @@
     "description": "Used as a label of the submit button of the SMSCodeInputView.",
     "placeholders": {}
   },
-  "verifyingSMSCodeText": "Verificando código SMS…",
+  "verifyingSMSCodeText": "A verificar o código SMS…",
   "@verifyingSMSCodeText": {
     "description": "Used as a status text of the SMSCodeInput when code verification is in progress.",
     "placeholders": {}
   },
-  "verifyItsYouText": "Confirmar sua identidade",
+  "verifyItsYouText": "Confirme a sua identidade",
   "@verifyItsYouText": {
     "description": "Used as a title of the dialog that requires re-authentication of the user when performing destructive actions.",
     "placeholders": {}
   },
-  "verifyPhoneNumberButtonText": "Próximo",
+  "verifyPhoneNumberButtonText": "Seguinte",
   "@verifyPhoneNumberButtonText": {
     "description": "Used as a label of the submit button of the PhoneInputView.",
     "placeholders": {}
@@ -419,47 +419,47 @@
     "description": "",
     "placeholders": {}
   },
-  "wrongOrNoPasswordErrorText": "A senha é inválida ou o usuário não tem uma senha",
+  "wrongOrNoPasswordErrorText": "A palavra-passe é inválida ou o utilizador não tem palavra-passe",
   "@wrongOrNoPasswordErrorText": {
     "description": "Used as an error text of the PasswordInput when provided password is empty or is not correct.",
     "placeholders": {}
   },
-  "uploadButtonText": "Carregue ficheiro",
+  "uploadButtonText": "Enviar ficheiro",
   "@uploadButtonText": {
     "description": "UploadButton label",
     "placeholders": {}
   },
-  "verifyEmailTitle": "Verifique o seu email",
+  "verifyEmailTitle": "Verifique o seu e-mail",
   "@verifyEmailTitle": {
     "description": "EmailVerificationScreen title",
     "placeholders": {}
   },
-  "verificationEmailSentText": "Um email de verificação foi enviado para seu email. Confira sua caixa de entrada e clique no link para verificar o seu endereço de email.",
+  "verificationEmailSentText": "Foi enviado um e-mail de verificação para o seu endereço de e-mail. Verifique o seu e-mail e toque na ligação para verificar o seu endereço de e-mail.",
   "@verificationEmailSentText": {
     "description": "Hint text indicating that verification email has been sent",
     "placeholders": {}
   },
-  "verificationFailedText": "Não conseguimos verificar seu endereço de email. ",
+  "verificationFailedText": "Não conseguimos verificar o seu endereço de e-mail. ",
   "@verificationFailedText": {
     "description": "Message indicating that something went wrong during email verification",
     "placeholders": {}
   },
-  "resendVerificationEmailButtonLabel": "Reenviar email de verificação",
+  "resendVerificationEmailButtonLabel": "Reenviar e-mail de verificação",
   "@resendVerificationEmailButtonLabel": {
     "description": "Button label that suggests to resend verification email",
     "placeholders": {}
   },
-  "verificationEmailSentTextShort": "Email de verificação enviado",
+  "verificationEmailSentTextShort": "E-mail de verificação enviado",
   "@verificationEmailSentTextShort": {
     "description": "Short version of the hint text indicating that verification email has been sent",
     "placeholders": {}
   },
-  "emailIsNotVerifiedText": "Email não está verificado",
+  "emailIsNotVerifiedText": "O e-mail não está verificado",
   "@emailIsNotVerifiedText": {
     "description": "Message indicating that email is not verified",
     "placeholders": {}
   },
-  "waitingForEmailVerificationText": "Aguardando verificação do email",
+  "waitingForEmailVerificationText": "A aguardar a verificação do e-mail",
   "@waitingForEmailVerificationText": {
     "description": "Message indicating that email is being verified",
     "placeholders": {}
@@ -474,22 +474,22 @@
     "description": "OK button label",
     "placeholders": {}
   },
-  "checkEmailHintText": "Por favor confira sua caixa de entrada e clique no link para verificar seu endereço de email.",
+  "checkEmailHintText": "Verifique o seu e-mail e toque na ligação para verificar o seu endereço de e-mail.",
   "@checkEmailHintText": {
     "description": "Hint text prompting the user to check email for verification link",
     "placeholders": {}
   },
-  "doneButtonLabel": "Feito",
+  "doneButtonLabel": "Concluído",
   "@doneButtonLabel": {
     "description": "Done button label",
     "placeholders": {}
   },
-  "invalidVerificationCodeErrorText": "O código que inseriu é inválido. Por favor tente novamente.",
+  "invalidVerificationCodeErrorText": "O código que introduziu é inválido. Tente novamente.",
   "@invalidVerificationCodeErrorText": {
     "description": "Error text indicating that entered SMS code is invalid",
     "placeholders": {}
   },
-  "ulinkProviderAlertTitle": "Desassociar provedor",
+  "ulinkProviderAlertTitle": "Desassociar fornecedor",
   "@ulinkProviderAlertTitle": {
     "description": "Title that is shown in AlertDialog asking for provider unlink confirmation",
     "placeholders": {}
@@ -504,22 +504,22 @@
     "description": "Cancel button label",
     "placeholders": {}
   },
-  "unlinkProviderAlertMessage": "Tem a certeza que quer desassociar este provedor?",
+  "unlinkProviderAlertMessage": "Tem a certeza de que pretende desassociar este fornecedor?",
   "@unlinkProviderAlertMessage": {
     "description": "Text that is shown as a message of the AlertDialog confirming provider unlink",
     "placeholders": {}
   },
-  "weakPasswordErrorText": "A senha deve ter pelo menos 6 caracteres",
+  "weakPasswordErrorText": "A palavra-passe deve ter pelo menos 6 caracteres",
   "@weakPasswordErrorText": {
     "description": "Error text suggesting that used password is too weak",
     "placeholders": {}
   },
-  "confirmDeleteAccountAlertTitle": "Confirmar eliminação de conta",
+  "confirmDeleteAccountAlertTitle": "Confirmar eliminação da conta",
   "@confirmDeleteAccountAlertTitle": {
     "description": "Delete account confirmation dialog title",
     "placeholders": {}
   },
-  "confirmDeleteAccountAlertMessage": "Tem a certeza que quer eliminar sua conta?",
+  "confirmDeleteAccountAlertMessage": "Tem a certeza de que pretende eliminar a sua conta?",
   "@confirmDeleteAccountAlertMessage": {
     "description": "Delete account confirmation dialog message",
     "placeholders": {}
@@ -529,22 +529,22 @@
     "description": "Confirm delete account button label",
     "placeholders": {}
   },
-  "sendVerificationEmailLabel": "Enviar email de verificação",
+  "sendVerificationEmailLabel": "Enviar e-mail de verificação",
   "@sendVerificationEmailLabel": {
     "description": "Used as a button label to send a verification email",
     "placeholders": {}
   },
-  "emailLinkConfirmEmailText": "Confirme seu email para continuar o login",
+  "emailLinkConfirmEmailText": "Confirme o e-mail para continuar o início de sessão",
   "@emailLinkConfirmEmailText": {
     "description": "Shown on EmailLinkSignInView when a sign-in link was opened on a different device and the user must confirm their email.",
     "placeholders": {}
   },
-  "emailLinkWrongDeviceErrorText": "Tente abrir o link no mesmo dispositivo ou navegador em que você iniciou o login.",
+  "emailLinkWrongDeviceErrorText": "Tente abrir a ligação no mesmo dispositivo ou navegador em que começou a iniciar sessão.",
   "@emailLinkWrongDeviceErrorText": {
     "description": "Used as an error message when an email sign-in link that must be completed on the device that requested it is opened elsewhere.",
     "placeholders": {}
   },
-  "emailLinkDifferentAnonymousUserErrorText": "A sessão associada a este pedido de login expirou ou foi apagada.",
+  "emailLinkDifferentAnonymousUserErrorText": "A sessão associada a este pedido de início de sessão expirou ou foi limpa.",
   "@emailLinkDifferentAnonymousUserErrorText": {
     "description": "Used as an error message when an email sign-in link was requested by an anonymous user who is no longer signed in.",
     "placeholders": {}

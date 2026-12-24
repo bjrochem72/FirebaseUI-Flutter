@@ -24,13 +24,14 @@ class PtLocalizations extends FirebaseUILocalizationLabels {
 
   @override
   String get confirmPasswordDoesNotMatchErrorText =>
-      "As senhas não correspondem";
+      "As palavras-passe não correspondem";
 
   @override
-  String get confirmPasswordInputLabel => "Confirmar senha";
+  String get confirmPasswordInputLabel => "Confirmar palavra-passe";
 
   @override
-  String get confirmPasswordIsRequiredErrorText => "Confirme sua senha";
+  String get confirmPasswordIsRequiredErrorText =>
+      "Confirme a sua palavra-passe";
 
   @override
   String get continueText => "Continuar";
@@ -40,14 +41,14 @@ class PtLocalizations extends FirebaseUILocalizationLabels {
 
   @override
   String get credentialAlreadyInUseErrorText =>
-      "Este provedor está associado a uma conta de usuário diferente.";
+      "Este fornecedor está associado a uma conta de utilizador diferente.";
 
   @override
-  String get deleteAccount => "Excluir conta";
+  String get deleteAccount => "Eliminar conta";
 
   @override
   String get differentMethodsSignInTitleText =>
-      "Use um dos métodos a seguir para fazer login";
+      "Use um dos seguintes métodos para iniciar sessão";
 
   @override
   String get disable => "Desativar";
@@ -56,38 +57,40 @@ class PtLocalizations extends FirebaseUILocalizationLabels {
   String get eastInitialLabel => "E";
 
   @override
-  String get emailInputLabel => "Email";
+  String get emailInputLabel => "E-mail";
 
   @override
-  String get emailIsRequiredErrorText => "O email é obrigatório";
+  String get emailIsRequiredErrorText => "O e-mail é obrigatório";
 
   @override
-  String get emailLinkSignInButtonLabel => "Fazer login com um link mágico";
+  String get emailLinkSignInButtonLabel => "Iniciar sessão com ligação mágica";
 
   @override
-  String get emailTakenErrorText => "Já existe uma conta com este email";
+  String get emailTakenErrorText => "Já existe uma conta com este e-mail";
 
   @override
   String get enable => "Ativar";
 
   @override
-  String get enableMoreSignInMethods => "Ative mais métodos de login";
+  String get enableMoreSignInMethods =>
+      "Ativar mais métodos de início de sessão";
 
   @override
   String get enterSMSCodeText => "Introduza o código SMS";
 
   @override
-  String get findProviderForEmailTitleText => "Insira seu email para continuar";
+  String get findProviderForEmailTitleText =>
+      "Introduza o seu e-mail para continuar";
 
   @override
-  String get forgotPasswordButtonLabel => "Esqueceu a senha?";
+  String get forgotPasswordButtonLabel => "Esqueceu-se da palavra-passe?";
 
   @override
   String get forgotPasswordHintText =>
-      "Forneça seu email. Depois disso, vamos enviar uma mensagem com um link para redefinir sua senha";
+      "Indique o seu e-mail e enviamos-lhe uma ligação para repor a sua palavra-passe";
 
   @override
-  String get forgotPasswordViewTitle => "Esqueci a senha";
+  String get forgotPasswordViewTitle => "Palavra-passe esquecida";
 
   @override
   String get geopointLabel => "geopoint";
@@ -99,13 +102,13 @@ class PtLocalizations extends FirebaseUILocalizationLabels {
   String get invalidCountryCode => "Código inválido";
 
   @override
-  String get isNotAValidEmailErrorText => "Forneça um email válido";
+  String get isNotAValidEmailErrorText => "Indique um e-mail válido";
 
   @override
   String get latitudeLabel => "latitude";
 
   @override
-  String get linkEmailButtonText => "Próximo";
+  String get linkEmailButtonText => "Seguinte";
 
   @override
   String get longitudeLabel => "longitude";
@@ -114,7 +117,7 @@ class PtLocalizations extends FirebaseUILocalizationLabels {
   String get mapLabel => "mapa";
 
   @override
-  String get mfaTitle => "Verificação em duas etapas";
+  String get mfaTitle => "Verificação em dois passos";
 
   @override
   String get name => "Nome";
@@ -135,14 +138,14 @@ class PtLocalizations extends FirebaseUILocalizationLabels {
   String get on => "Ativada";
 
   @override
-  String get passwordInputLabel => "Senha";
+  String get passwordInputLabel => "Palavra-passe";
 
   @override
-  String get passwordIsRequiredErrorText => "A senha é obrigatória";
+  String get passwordIsRequiredErrorText => "A palavra-passe é obrigatória";
 
   @override
   String get passwordResetEmailSentText =>
-      "Enviámos para seu email um link que permite redefinir sua senha. Confira sua caixa de entrada.";
+      "Enviámos-lhe um e-mail com uma ligação para repor a sua palavra-passe. Verifique o seu e-mail.";
 
   @override
   String get phoneInputLabel => "Número de telefone";
@@ -155,73 +158,74 @@ class PtLocalizations extends FirebaseUILocalizationLabels {
       "O número de telefone é obrigatório";
 
   @override
-  String get phoneVerificationViewTitleText => "Insira seu número de telefone";
+  String get phoneVerificationViewTitleText =>
+      "Introduza o seu número de telefone";
 
   @override
   String get profile => "Perfil";
 
   @override
-  String get provideEmail => "Forneça seu email e senha";
+  String get provideEmail => "Indique o seu e-mail e a sua palavra-passe";
 
   @override
   String get referenceLabel => "referência";
 
   @override
-  String get registerActionText => "Inscrever-se";
+  String get registerActionText => "Registar-se";
 
   @override
   String get registerHintText => "Não tem uma conta?";
 
   @override
-  String get registerText => "Inscrever-se";
+  String get registerText => "Registar-se";
 
   @override
-  String get resetPasswordButtonLabel => "Redefinir senha";
+  String get resetPasswordButtonLabel => "Repor palavra-passe";
 
   @override
-  String get sendLinkButtonLabel => "Enviar link mágico";
+  String get sendLinkButtonLabel => "Enviar ligação mágica";
 
   @override
-  String get signInActionText => "Fazer login";
+  String get signInActionText => "Iniciar sessão";
 
   @override
   String get signInHintText => "Já tem uma conta?";
 
   @override
-  String get signInMethods => "Métodos de login";
+  String get signInMethods => "Métodos de início de sessão";
 
   @override
-  String get signInText => "Fazer login";
+  String get signInText => "Iniciar sessão";
 
   @override
-  String get signInWithAppleButtonText => "Fazer login com a Apple";
+  String get signInWithAppleButtonText => "Iniciar sessão com a Apple";
 
   @override
   String get signInWithEmailLinkSentText =>
-      "Enviámos um link mágico para seu email. Confira sua caixa de entrada e clique nesse link para fazer login";
+      "Enviámos-lhe um e-mail com uma ligação mágica. Verifique o seu e-mail e siga a ligação para iniciar sessão";
 
   @override
   String get signInWithEmailLinkViewTitleText =>
-      "Fazer login com um link mágico";
+      "Iniciar sessão com ligação mágica";
 
   @override
-  String get signInWithFacebookButtonText => "Fazer login com o Facebook";
+  String get signInWithFacebookButtonText => "Iniciar sessão com o Facebook";
 
   @override
-  String get signInWithGoogleButtonText => "Fazer login com o Google";
+  String get signInWithGoogleButtonText => "Iniciar sessão com o Google";
 
   @override
-  String get signInWithPhoneButtonText => "Fazer login com seu smartphone";
+  String get signInWithPhoneButtonText => "Iniciar sessão com o telemóvel";
 
   @override
-  String get signInWithTwitterButtonText => "Fazer login com o Twitter";
+  String get signInWithTwitterButtonText => "Iniciar sessão com o Twitter";
 
   @override
-  String get signOutButtonText => "Sair";
+  String get signOutButtonText => "Terminar sessão";
 
   @override
   String get smsAutoresolutionFailedError =>
-      "Não foi possível preencher o código SMS automaticamente. Insira o código de forma manual";
+      "Não foi possível obter o código SMS automaticamente. Introduza o código manualmente";
 
   @override
   String get southInitialLabel => "S";
@@ -251,48 +255,48 @@ class PtLocalizations extends FirebaseUILocalizationLabels {
   String get verifyCodeButtonText => "Verificar";
 
   @override
-  String get verifyingSMSCodeText => "Verificando código SMS…";
+  String get verifyingSMSCodeText => "A verificar o código SMS…";
 
   @override
-  String get verifyItsYouText => "Confirmar sua identidade";
+  String get verifyItsYouText => "Confirme a sua identidade";
 
   @override
-  String get verifyPhoneNumberButtonText => "Próximo";
+  String get verifyPhoneNumberButtonText => "Seguinte";
 
   @override
   String get westInitialLabel => "W";
 
   @override
   String get wrongOrNoPasswordErrorText =>
-      "A senha é inválida ou o usuário não tem uma senha";
+      "A palavra-passe é inválida ou o utilizador não tem palavra-passe";
 
   @override
-  String get uploadButtonText => "Carregue ficheiro";
+  String get uploadButtonText => "Enviar ficheiro";
 
   @override
-  String get verifyEmailTitle => "Verifique o seu email";
+  String get verifyEmailTitle => "Verifique o seu e-mail";
 
   @override
   String get verificationEmailSentText =>
-      "Um email de verificação foi enviado para seu email. Confira sua caixa de entrada e clique no link para verificar o seu endereço de email.";
+      "Foi enviado um e-mail de verificação para o seu endereço de e-mail. Verifique o seu e-mail e toque na ligação para verificar o seu endereço de e-mail.";
 
   @override
   String get verificationFailedText =>
-      "Não conseguimos verificar seu endereço de email. ";
+      "Não conseguimos verificar o seu endereço de e-mail. ";
 
   @override
   String get resendVerificationEmailButtonLabel =>
-      "Reenviar email de verificação";
+      "Reenviar e-mail de verificação";
 
   @override
-  String get verificationEmailSentTextShort => "Email de verificação enviado";
+  String get verificationEmailSentTextShort => "E-mail de verificação enviado";
 
   @override
-  String get emailIsNotVerifiedText => "Email não está verificado";
+  String get emailIsNotVerifiedText => "O e-mail não está verificado";
 
   @override
   String get waitingForEmailVerificationText =>
-      "Aguardando verificação do email";
+      "A aguardar a verificação do e-mail";
 
   @override
   String get dismissButtonLabel => "Ignorar";
@@ -302,17 +306,17 @@ class PtLocalizations extends FirebaseUILocalizationLabels {
 
   @override
   String get checkEmailHintText =>
-      "Por favor confira sua caixa de entrada e clique no link para verificar seu endereço de email.";
+      "Verifique o seu e-mail e toque na ligação para verificar o seu endereço de e-mail.";
 
   @override
-  String get doneButtonLabel => "Feito";
+  String get doneButtonLabel => "Concluído";
 
   @override
   String get invalidVerificationCodeErrorText =>
-      "O código que inseriu é inválido. Por favor tente novamente.";
+      "O código que introduziu é inválido. Tente novamente.";
 
   @override
-  String get ulinkProviderAlertTitle => "Desassociar provedor";
+  String get ulinkProviderAlertTitle => "Desassociar fornecedor";
 
   @override
   String get confirmUnlinkButtonLabel => "Desassociar";
@@ -322,34 +326,34 @@ class PtLocalizations extends FirebaseUILocalizationLabels {
 
   @override
   String get unlinkProviderAlertMessage =>
-      "Tem a certeza que quer desassociar este provedor?";
+      "Tem a certeza de que pretende desassociar este fornecedor?";
 
   @override
   String get weakPasswordErrorText =>
-      "A senha deve ter pelo menos 6 caracteres";
+      "A palavra-passe deve ter pelo menos 6 caracteres";
 
   @override
-  String get confirmDeleteAccountAlertTitle => "Confirmar eliminação de conta";
+  String get confirmDeleteAccountAlertTitle => "Confirmar eliminação da conta";
 
   @override
   String get confirmDeleteAccountAlertMessage =>
-      "Tem a certeza que quer eliminar sua conta?";
+      "Tem a certeza de que pretende eliminar a sua conta?";
 
   @override
   String get confirmDeleteAccountButtonLabel => "Sim, eliminar";
 
   @override
-  String get sendVerificationEmailLabel => "Enviar email de verificação";
+  String get sendVerificationEmailLabel => "Enviar e-mail de verificação";
 
   @override
   String get emailLinkConfirmEmailText =>
-      "Confirme seu email para continuar o login";
+      "Confirme o e-mail para continuar o início de sessão";
 
   @override
   String get emailLinkWrongDeviceErrorText =>
-      "Tente abrir o link no mesmo dispositivo ou navegador em que você iniciou o login.";
+      "Tente abrir a ligação no mesmo dispositivo ou navegador em que começou a iniciar sessão.";
 
   @override
   String get emailLinkDifferentAnonymousUserErrorText =>
-      "A sessão associada a este pedido de login expirou ou foi apagada.";
+      "A sessão associada a este pedido de início de sessão expirou ou foi limpa.";
 }
