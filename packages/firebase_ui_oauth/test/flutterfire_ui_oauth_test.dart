@@ -189,6 +189,15 @@ void main() {
       expect(textFinder, findsOneWidget);
     });
 
+    testWidgets('meets the Android tap target size', (tester) async {
+      final handle = tester.ensureSemantics();
+      await tester.pumpWidget(renderMaterialButton());
+
+      await expectLater(tester, meetsGuideline(androidTapTargetGuideline));
+      await expectLater(tester, meetsGuideline(iOSTapTargetGuideline));
+      handle.dispose();
+    });
+
     testWidgets('renders an icon', (tester) async {
       await tester.pumpWidget(renderMaterialButton());
 

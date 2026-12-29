@@ -2,6 +2,8 @@
 // for details. All rights reserved. Use of this source code is governed by a
 // BSD-style license that can be found in the LICENSE file.
 
+import 'dart:math' as math;
+
 import 'package:firebase_auth/firebase_auth.dart' as fba;
 import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:material_ui/material_ui.dart';
@@ -143,7 +145,10 @@ class _OAuthProviderButtonBaseState extends State<OAuthProviderButtonBase>
   @override
   late final OAuthProvider provider = widget.provider;
 
-  double get _height => widget.size + widget._padding * 2;
+  // At least 48 high, Android's smallest tap target (Apple's is 44): the 19
+  // point label alone gives 44.3.
+  double get _height =>
+      math.max(widget.size + widget._padding * 2, kMinInteractiveDimension);
   late bool isLoading = widget.isLoading;
 
   @override
