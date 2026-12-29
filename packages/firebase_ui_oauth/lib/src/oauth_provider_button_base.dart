@@ -233,24 +233,31 @@ class _OAuthProviderButtonBaseState extends State<OAuthProviderButtonBase>
       height: _height,
       width: widget.label.isEmpty ? _height : null,
       margin: margin,
-      child: Stack(
-        children: [
-          _ButtonContent(
-            assetsPackage: style.assetsPackage,
-            iconSrc: style.iconSrc,
-            iconPadding: style.iconPadding,
-            isLoading: isLoading,
-            label: widget.label,
-            height: _height,
-            fontSize: widget.size,
-            textColor: style.color,
-            loadingIndicator: widget.loadingIndicator,
-            borderRadius: br,
-            borderColor: style.borderColor,
-            iconBackgroundColor: style.iconBackgroundColor,
+      // One button for a screen reader, named by its label: the tap is on the
+      // ink layer and the label sits beside it in the stack.
+      child: MergeSemantics(
+        child: Semantics(
+          button: true,
+          child: Stack(
+            children: [
+              _ButtonContent(
+                assetsPackage: style.assetsPackage,
+                iconSrc: style.iconSrc,
+                iconPadding: style.iconPadding,
+                isLoading: isLoading,
+                label: widget.label,
+                height: _height,
+                fontSize: widget.size,
+                textColor: style.color,
+                loadingIndicator: widget.loadingIndicator,
+                borderRadius: br,
+                borderColor: style.borderColor,
+                iconBackgroundColor: style.iconBackgroundColor,
+              ),
+              _MaterialForeground(onTap: _signIn),
+            ],
           ),
-          _MaterialForeground(onTap: _signIn),
-        ],
+        ),
       ),
     );
   }
@@ -397,7 +404,13 @@ class _ButtonContent extends StatelessWidget {
   Widget build(BuildContext context) {
     final icon = Padding(
       padding: EdgeInsets.all(iconPadding),
-      child: SvgPicture.string(iconSrc, width: height, height: height),
+      child: SvgPicture.string(
+        iconSrc,
+        width: height,
+        height: height,
+        // The label names the button; the logo beside it says nothing more.
+        excludeFromSemantics: label.isNotEmpty,
+      ),
     );
 
     if (label.isEmpty) {

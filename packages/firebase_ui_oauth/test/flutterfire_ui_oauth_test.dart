@@ -2,7 +2,13 @@
 // for details. All rights reserved. Use of this source code is governed by a
 // BSD-style license that can be found in the LICENSE file.
 
+import 'package:cupertino_ui/cupertino_ui.dart'
+    show
+        CupertinoButton,
+        CupertinoUserInterfaceLevel,
+        CupertinoUserInterfaceLevelData;
 import 'package:firebase_auth/firebase_auth.dart' as fba;
+import 'package:flutter/semantics.dart' show SemanticsAction;
 import 'package:firebase_ui_auth/firebase_ui_auth.dart';
 import 'package:firebase_ui_oauth/firebase_ui_oauth.dart';
 import 'package:material_ui/material_ui.dart';
@@ -195,6 +201,57 @@ void main() {
 
       await expectLater(tester, meetsGuideline(androidTapTargetGuideline));
       await expectLater(tester, meetsGuideline(iOSTapTargetGuideline));
+      handle.dispose();
+    });
+
+    testWidgets('is one button named by its label', (tester) async {
+      final handle = tester.ensureSemantics();
+      await tester.pumpWidget(renderMaterialButton());
+
+      await expectLater(tester, meetsGuideline(labeledTapTargetGuideline));
+      expect(
+        tester.getSemantics(find.bySemanticsLabel('Sign in with Google')),
+        matchesSemantics(
+          label: 'Sign in with Google',
+          isButton: true,
+          hasTapAction: true,
+          hasFocusAction: true,
+          isFocusable: true,
+        ),
+      );
+      handle.dispose();
+    });
+
+    testWidgets('in the iPhone style too: 48 high, one named button', (
+      tester,
+    ) async {
+      final handle = tester.ensureSemantics();
+      await tester.pumpWidget(
+        DefaultAssetBundle(
+          bundle: FakeAssetBundle(),
+          child: MaterialApp(
+            home: CupertinoUserInterfaceLevel(
+              data: CupertinoUserInterfaceLevelData.base,
+              child: Scaffold(
+                body: OAuthProviderButtonBase(
+                  provider: provider,
+                  label: 'Sign in with Google',
+                  loadingIndicator: const CircularProgressIndicator(),
+                  auth: FakeAuth(),
+                ),
+              ),
+            ),
+          ),
+        ),
+      );
+
+      await expectLater(tester, meetsGuideline(androidTapTargetGuideline));
+      await expectLater(tester, meetsGuideline(labeledTapTargetGuideline));
+      expect(find.byType(CupertinoButton), findsOneWidget);
+      final node = tester.getSemantics(
+        find.bySemanticsLabel('Sign in with Google'),
+      );
+      expect(node.getSemanticsData().hasAction(SemanticsAction.tap), isTrue);
       handle.dispose();
     });
 
