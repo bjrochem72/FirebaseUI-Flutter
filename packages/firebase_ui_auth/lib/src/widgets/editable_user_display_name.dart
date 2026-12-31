@@ -53,6 +53,13 @@ class _EditableUserDisplayNameState extends State<EditableUserDisplayName> {
   late bool _editing = displayName == null;
   bool _isLoading = false;
 
+  @override
+  void dispose() {
+    // m72: this state made these, so it disposes them.
+    ctrl.dispose();
+    super.dispose();
+  }
+
   void _onEdit() {
     setState(() {
       _editing = true;

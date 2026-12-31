@@ -147,6 +147,8 @@ class __EmailVerificationScreenContentState
   }
 
   void _sendEmailVerification(void _) {
+    // m72: the screen may close before its first frame is done.
+    if (!mounted) return;
     controller
       ..addListener(() {
         setState(() {});
@@ -163,6 +165,13 @@ class __EmailVerificationScreenContentState
   }
 
   EmailVerificationState get state => controller.state;
+
+  @override
+  void dispose() {
+    // m72: the screen made the controller, so it disposes it.
+    controller.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {

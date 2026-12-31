@@ -42,6 +42,23 @@ class AuthFlow<T extends AuthProvider> extends ValueNotifier<AuthState>
   AuthAction? _action;
   final List<VoidCallback> _onDispose = [];
 
+  // m72: a sign-in can end after its screen is gone (the user left while the
+  // Google sheet was open). The flow is disposed by then, so a late result is
+  // dropped, never set on a disposed notifier.
+  bool _disposed = false;
+
+  @override
+  set value(AuthState newValue) {
+    if (_disposed) return;
+    super.value = newValue;
+  }
+
+  @override
+  void dispose() {
+    _disposed = true;
+    super.dispose();
+  }
+
   final T _provider;
 
   @override

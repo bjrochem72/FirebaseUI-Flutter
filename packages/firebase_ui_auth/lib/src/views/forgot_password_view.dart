@@ -49,6 +49,13 @@ class _ForgotPasswordViewState extends State<ForgotPasswordView> {
   final formKey = GlobalKey<FormState>();
   bool emailSent = false;
 
+  @override
+  void dispose() {
+    // m72: this state made these, so it disposes them.
+    emailCtrl.dispose();
+    super.dispose();
+  }
+
   fba.FirebaseAuth get auth => widget.auth ?? fba.FirebaseAuth.instance;
   bool isLoading = false;
   fba.FirebaseAuthException? exception;

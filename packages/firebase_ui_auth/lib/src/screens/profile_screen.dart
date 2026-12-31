@@ -356,6 +356,8 @@ class _EmailVerificationBadgeState extends State<_EmailVerificationBadge> {
   @override
   void dispose() {
     service.removeListener(listener);
+    // m72: the badge made the controller, so it disposes it.
+    service.dispose();
     super.dispose();
   }
 

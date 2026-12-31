@@ -301,6 +301,9 @@ class _AuthFlowBuilderState<T extends AuthController>
 
     if (widget.flowKey == null && widget.flow == null) {
       flow.reset();
+      // m72: this builder made the flow, so it disposes it. A flow passed in
+      // or shared by key belongs to someone else.
+      flow.dispose();
     }
 
     super.dispose();

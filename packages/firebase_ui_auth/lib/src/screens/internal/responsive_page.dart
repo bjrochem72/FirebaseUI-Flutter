@@ -121,6 +121,14 @@ class _ResponsivePageState extends State<ResponsivePage> {
   final paddingListenable = ValueNotifier<double>(0);
   final key = GlobalKey();
 
+  @override
+  void dispose() {
+    // m72: the page owns its scroll controller and padding notifier.
+    ctrl.dispose();
+    paddingListenable.dispose();
+    super.dispose();
+  }
+
   void _onKeyboardPositionChanged(double position) {
     if (!ctrl.hasClients) {
       return;

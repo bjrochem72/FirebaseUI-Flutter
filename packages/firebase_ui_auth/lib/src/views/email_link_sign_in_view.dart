@@ -41,6 +41,13 @@ class _EmailLinkSignInViewState extends State<EmailLinkSignInView> {
   final emailCtrl = TextEditingController();
   late final canPop = Navigator.canPop(context);
 
+  @override
+  void dispose() {
+    // m72: this state made these, so it disposes them.
+    emailCtrl.dispose();
+    super.dispose();
+  }
+
   // Stays true after a failed attempt, so the user can correct the email.
   bool isConfirmingEmail = false;
 

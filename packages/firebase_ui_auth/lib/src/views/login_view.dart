@@ -82,6 +82,17 @@ class _LoginViewState extends State<LoginView> {
   bool get _showAuthActionSwitch => widget.showAuthActionSwitch ?? true;
   bool _buttonsBuilt = false;
 
+  // m72: one recogniser for the "Register" / "Sign in" link, made once and
+  // disposed with the view (a new one made in each build was never disposed).
+  late final TapGestureRecognizer _switchActionRecognizer =
+      TapGestureRecognizer();
+
+  @override
+  void dispose() {
+    _switchActionRecognizer.dispose();
+    super.dispose();
+  }
+
   void setAction(AuthAction action) {
     setState(() {
       _action = action;
@@ -174,7 +185,7 @@ class _LoginViewState extends State<LoginView> {
                   context,
                 ).textTheme.labelLarge?.copyWith(color: registerTextColor),
                 mouseCursor: SystemMouseCursors.click,
-                recognizer: TapGestureRecognizer()
+                recognizer: _switchActionRecognizer
                   ..onTap = () => _handleDifferentAuthAction(context),
               ),
             ],

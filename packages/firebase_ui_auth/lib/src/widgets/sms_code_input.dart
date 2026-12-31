@@ -164,6 +164,8 @@ class SMSCodeInputState extends State<SMSCodeInput> {
   @override
   void dispose() {
     controller.dispose();
+    // m72: the focus node was never disposed.
+    focusNode.dispose();
     super.dispose();
   }
 

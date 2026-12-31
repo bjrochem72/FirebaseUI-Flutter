@@ -138,6 +138,15 @@ class PhoneInputState extends State<PhoneInput> {
   String? country;
   bool isValidCountryCode = true;
 
+  @override
+  void dispose() {
+    // m72: this state made these, so it disposes them.
+    countryController.dispose();
+    numberController.dispose();
+    numberFocusNode.dispose();
+    super.dispose();
+  }
+
   // ignore: library_private_types_in_public_api
   _CountryCodeItem? countryCodeItem;
 

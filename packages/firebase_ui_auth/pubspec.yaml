@@ -32,6 +32,8 @@ dev_dependencies:
     sdk: flutter
   flutter_lints: ^6.0.0
   mockito: ^5.4.4
+  # m72: leak tests for the dispose fixes (test/leaks).
+  leak_tracker_flutter_testing: ^3.0.10
 
 false_secrets:
   - example/**

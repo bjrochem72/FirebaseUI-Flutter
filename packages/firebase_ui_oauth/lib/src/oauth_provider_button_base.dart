@@ -464,11 +464,14 @@ class _ButtonContent extends StatelessWidget {
                   CupertinoUserInterfaceLevel.maybeOf(context) != null;
               final topPadding = isCupertino ? (height - fontSize) / 2 : 0.0;
 
-              final textWidth = (TextPainter(
+              // m72: measure, then dispose the painter (it holds a paragraph).
+              final painter = TextPainter(
                 text: text,
                 textDirection: Directionality.of(context),
                 maxLines: 1,
-              )..layout(maxWidth: availableWidth)).size.width;
+              )..layout(maxWidth: availableWidth);
+              final textWidth = painter.size.width;
+              painter.dispose();
               final freeSpace = totalButtonWidth - textWidth;
               final startPadding = (freeSpace / 2 - totalIconWidth).clamp(
                 0.0,

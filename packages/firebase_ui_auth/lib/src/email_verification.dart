@@ -62,8 +62,20 @@ class EmailVerificationController extends ValueNotifier<EmailVerificationState>
     WidgetsBinding.instance.addObserver(this);
   }
 
+  // m72: sending the email, reloading the user and following the link all
+  // finish later. Once the screen has disposed this controller, a late result
+  // is dropped, never set on a disposed notifier.
+  bool _disposed = false;
+
+  @override
+  set value(EmailVerificationState newValue) {
+    if (_disposed) return;
+    super.value = newValue;
+  }
+
   @override
   void dispose() {
+    _disposed = true;
     _linkSubscription?.cancel();
     WidgetsBinding.instance.removeObserver(this);
     super.dispose();

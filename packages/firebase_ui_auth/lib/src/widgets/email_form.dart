@@ -211,6 +211,18 @@ class _SignInFormContentState extends State<_SignInFormContent> {
   final passwordFocusNode = FocusNode();
   final confirmPasswordFocusNode = FocusNode();
 
+  @override
+  void dispose() {
+    // m72: the form owns its fields' controllers and focus nodes.
+    emailCtrl.dispose();
+    passwordCtrl.dispose();
+    confirmPasswordCtrl.dispose();
+    emailFocusNode.dispose();
+    passwordFocusNode.dispose();
+    confirmPasswordFocusNode.dispose();
+    super.dispose();
+  }
+
   String _chooseButtonLabel() {
     final ctrl = AuthController.ofType<EmailAuthController>(context);
     final l = FirebaseUILocalizations.labelsOf(context);
